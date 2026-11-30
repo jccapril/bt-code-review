@@ -4,10 +4,10 @@ BTCR 是本地代码审核 CLI，支持 ChatGPT 订阅、OpenAI 兼容 API 和�
 
 ## 安装
 
-需要 Node.js 18 或更高版本和 Git。以下命令从 GitHub Release 安装预编译程序，适用于 macOS、Linux 和 Windows 的 x64、arm64 架构。
+需要 Node.js 18 或更高版本和 Git。通过 npm 全局安装 BTCR，支持 macOS、Linux 和 Windows 的 x64 和 arm64 架构。
 
 ```sh
-npm install -g https://github.com/jccapril/bt-code-review/releases/download/v0.1.6/bt-code-review-0.1.6.tgz
+npm install -g bt-code-review
 btcr --version
 ```
 
